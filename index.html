@@ -18,7 +18,8 @@
 <script>
 (()=>{'use strict';
 // ====== CONFIGURAÇÃO DO SUPABASE (deixe vazio para usar só o modo local) ======
-const SB_URL='',SB_KEY='';
+const SB_URL='https://wpzttfbvzteyrjlrqbxb.supabase.co',
+SB_KEY='sb_publishable_wwfP-tADE1AE18NYrW8yUw_sOsZGkhY';
 // ===============================================================================
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const POS={goleiro:{label:'Goleiro',icon:'🧤',skills:[['reflexo','Reflexo'],['posicionamento','Posicionamento'],['umContraUm','Um contra um'],['reposicao','Reposição de bola'],['jogoPes','Jogo com os pés'],['comunicacao','Comunicação']]},fixo:{label:'Fixo',icon:'🛡️',skills:[['passe','Passe'],['dominio','Domínio'],['marcacao','Marcação'],['recomposicao','Recomposição'],['desarme','Desarme / antecipação'],['visao','Visão de jogo'],['velocidade','Velocidade']]},ala:{label:'Ala',icon:'⚡',skills:[['passe','Passe'],['dominio','Domínio'],['drible','Drible'],['finalizacao','Finalização'],['marcacao','Marcação'],['recomposicao','Recomposição'],['velocidade','Velocidade']]},pivo:{label:'Pivô',icon:'🎯',skills:[['passe','Passe / parede'],['dominio','Domínio e proteção'],['drible','Giro / drible'],['finalizacao','Finalização'],['forca','Força / equilíbrio'],['movimentacao','Movimentação ofensiva'],['decisao','Decisão de jogo']]}};
